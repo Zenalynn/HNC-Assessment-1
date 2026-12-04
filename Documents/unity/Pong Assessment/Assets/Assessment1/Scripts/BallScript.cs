@@ -62,7 +62,7 @@ public class BallScript : MonoBehaviour
         
         BallBody = GetComponent<Rigidbody2D>();//   Gets RigidBody2D component for assignment.
         BallAudio = GetComponent<AudioSource>();//  gets audio component for assignment. 
-        SpawnBall(1);//   Call the 'SpawnBall' function that you will need to write, **WITH A PARAMETER** so it moves right
+        SpawnBall(1); //first call of "spawning" the ball. always starts moving right 
         ///////////////////////////////////////////////////////////////////////////
     }
 
@@ -79,6 +79,9 @@ public class BallScript : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+
+
+
         ///////////////////////////////////////////////////////////////////////////
         // TODO: Use if statements to:
         // 1 make the ball start moving downward when it hits the top boundary
